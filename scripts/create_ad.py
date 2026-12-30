@@ -74,7 +74,7 @@ for i,(title,sub,desc,items) in enumerate(scenes):
         rr(d,(95,yy,W-95,yy+86),22,(255,255,255,18),(135,225,210,105),2)
         draw_center(d,yy+20,"•  "+item,25,"#BDF7E8",True)
         yy+=112
-    draw_center(d,1085,"معلمي السوداني  -  معاً نحو تعليم أفضل ومستقبل مشرف",18,"#B9CADB")
+    draw_center(d,1085,"معلمي السوداني   معاً نحو تعليم أفضل ومستقبل مشرف",18,"#B9CADB")
     im.save(f"{OUT}/scene{i+1}.png",quality=95)
 
 # Render each designed scene with subtle motion using FFmpeg, then join.
