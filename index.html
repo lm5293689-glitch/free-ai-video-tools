@@ -2,34 +2,69 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<title>أدوات الفيديو المجانية</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08111f">
+<meta name="description" content="دليل عربي لأفضل أدوات تحرير الفيديو المجانية ومفتوحة المصدر وتوليد الفيديو بالذكاء الاصطناعي.">
+<title>استوديو الفيديو المجاني | دليل الأدوات</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#131f32;--line:#26364d;--text:#edf4ff;--muted:#a9b8ce;--accent:#62d6b5}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1a3450 0,var(--bg) 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
-main{width:min(1050px,92%);margin:auto;padding:48px 0 64px}.hero{padding:34px 0 26px}.eyebrow{color:var(--accent);font-weight:700}.hero h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.2;margin:10px 0}.hero p{color:var(--muted);max-width:700px}.notice{border:1px solid #806b38;background:#332b19;color:#ffe6a6;padding:14px 16px;border-radius:14px;margin:20px 0 30px}
-h2{font-size:1.45rem;margin:34px 0 14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:linear-gradient(145deg,#17263b,#111b2b);border:1px solid var(--line);border-radius:18px;padding:19px;display:flex;flex-direction:column;min-height:190px}.card h3{margin:0 0 6px}.card p{color:var(--muted);margin:0 0 16px;font-size:.95rem;flex:1}.tag{font-size:.75rem;color:var(--accent);font-weight:700}.links{display:flex;gap:12px;flex-wrap:wrap}.links a{color:var(--accent);text-decoration:none;font-weight:700}.links a:hover{text-decoration:underline}.foot{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:.9rem}
+:root{color-scheme:dark;--bg:#08111f;--panel:#111e30;--panel2:#16263a;--line:#263a53;--ink:#eff6ff;--muted:#a9bbd1;--mint:#69e0bd;--blue:#8cbcff;--gold:#f5d58a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1d3d58 0,transparent 52%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+a{color:inherit}header,main,footer{width:min(1080px,92%);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:.2px}.brand span{color:var(--mint)}.top a{font-size:.88rem;color:var(--muted);text-decoration:none}
+.hero{padding:48px 0 28px}.pill{display:inline-flex;border:1px solid #315c5a;color:var(--mint);border-radius:99px;padding:4px 12px;font-size:.8rem;font-weight:700}.hero h1{font-size:clamp(2rem,7vw,3.7rem);line-height:1.18;max-width:760px;margin:15px 0}.hero p{color:var(--muted);max-width:720px;font-size:1.05rem;margin:0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:12px;padding:11px 16px;font-weight:750;background:var(--mint);color:#092019}.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.notice{border:1px solid #66552d;background:#2b261a;color:#ffe7ad;padding:14px 16px;border-radius:15px;margin:16px 0 30px;font-size:.94rem}
+nav{display:flex;gap:8px;overflow:auto;padding:5px 0 18px;scrollbar-width:thin}nav a{white-space:nowrap;text-decoration:none;background:#122238;border:1px solid var(--line);border-radius:99px;padding:8px 13px;font-size:.88rem;color:#dce9fa}
+section{scroll-margin-top:18px;margin:30px 0}h2{font-size:1.45rem;margin:0 0 5px}.sub{color:var(--muted);margin:0 0 16px;font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:13px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:18px;display:flex;flex-direction:column;min-height:210px;box-shadow:0 8px 24px #0002}.card h3{font-size:1.1rem;margin:7px 0 5px}.card p{color:var(--muted);font-size:.92rem;margin:0 0 14px;flex:1}.tag{font-size:.74rem;font-weight:800;color:var(--mint)}.links{display:flex;gap:14px;flex-wrap:wrap}.links a{font-size:.9rem;color:var(--blue);font-weight:750;text-decoration:none}.links a:hover{text-decoration:underline}
+.tip{background:#102b2c;border:1px solid #285653;padding:15px 17px;border-radius:15px;color:#d8fff1}.tip strong{color:var(--mint)}
+.phone{background:#172238;border:1px solid var(--line);padding:17px;border-radius:15px}.phone h3{margin:0 0 5px}.phone p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.88rem}footer a{color:var(--mint);text-decoration:none}
+@media(max-width:560px){header,main,footer{width:min(100% - 28px,1080px)}.hero{padding-top:34px}.card{min-height:0}.actions .btn{flex:1}.top{padding:14px 0}}
 </style>
 </head>
-<body><main>
-<header class="hero">
-<div class="eyebrow">مشروع مستقل • مجاني ومفتوح المصدر</div>
-<h1>اصنع فيديوهاتك بأدوات مجانية</h1>
-<p>دليل عربي مختصر لبرامج تحرير الفيديو وأدوات الذكاء الاصطناعي التي يمكنك تشغيلها محلياً. اختر الأداة المناسبة، وافتح مصدرها الرسمي للتنزيل والتعليمات.</p>
+<body>
+<header>
+<div class="top"><div class="brand">VIDEO<span>LAB</span> <small style="color:#a9bbd1;font-weight:500">عربي</small></div><a href="https://github.com/lm5293689-glitch/free-ai-video-tools">المصدر على GitHub ↗</a></div>
+<div class="hero">
+<span class="pill">دليل مجاني • يتجدد باستمرار</span>
+<h1>استوديو الفيديو المجاني يبدأ من هنا.</h1>
+<p>اكتشف محررات تعمل من المتصفح، وبرامج حاسوب مفتوحة المصدر، وأدوات ذكاء اصطناعي يمكنك تشغيلها محلياً. اختر حسب جهازك واحتياجك، دون اشتراكات أو شراء أرصدة.</p>
+<div class="actions"><a class="btn" href="#browser">ابدأ بمحررات المتصفح</a><a class="btn alt" href="#desktop">برامج الحاسوب</a></div>
+</div>
+<div class="notice"><strong>قبل أن تبدأ:</strong> «مجاني» لا يعني أن كل ميزة ذكاء اصطناعي أو الاستضافة السحابية مجانية. الأدوات التي تعالج ملفاتك محلياً لا ترفع الفيديو عادةً إلى خادم التحرير، لكنها قد تحتاج إنترنت لتحميل التطبيق أو النماذج أول مرة. لا ترفع ملفات خاصة إلى أي خدمة قبل مراجعة سياسة الخصوصية.</div>
+<nav aria-label="أقسام الدليل"><a href="#browser">من المتصفح</a><a href="#desktop">للحاسوب</a><a href="#ai">ذكاء اصطناعي</a><a href="#phone">الهاتف</a></nav>
 </header>
-<div class="notice"><strong>ملاحظة مهمة:</strong> البرنامج قد يكون مجانياً، لكن تشغيل نماذج توليد الفيديو يحتاج غالباً إلى بطاقة رسومية قوية. الاستضافة السحابية قد تكون مدفوعة؛ لا توجد هنا وعود بتوليد غير محدود مجاناً.</div>
-<h2>تحرير الفيديو</h2>
-<section class="grid">
-<article class="card"><span class="tag">مناسب للمبتدئين</span><h3>OpenShot</h3><p>قص وترتيب المقاطع وإضافة العناوين والمؤثرات على الحاسوب.</p><div class="links"><a href="https://www.openshot.org/" target="_blank" rel="noopener">الموقع الرسمي ↗</a><a href="https://github.com/OpenShot/openshot-qt" target="_blank" rel="noopener">المصدر ↗</a></div></article>
-<article class="card"><span class="tag">تحرير متعدد المسارات</span><h3>Shotcut</h3><p>تحرير مرن للفيديو والصوت والصور مع مرشحات وتصدير.</p><div class="links"><a href="https://shotcut.org/" target="_blank" rel="noopener">الموقع الرسمي ↗</a><a href="https://github.com/mltframework/shotcut" target="_blank" rel="noopener">المصدر ↗</a></div></article>
-<article class="card"><span class="tag">مستوى متقدم</span><h3>Kdenlive</h3><p>مشاريع احترافية متعددة المسارات وأدوات تحرير متقدمة.</p><div class="links"><a href="https://kdenlive.org/" target="_blank" rel="noopener">الموقع الرسمي ↗</a><a href="https://github.com/KDE/kdenlive" target="_blank" rel="noopener">المصدر ↗</a></div></article>
-<article class="card"><span class="tag">قص سريع</span><h3>LosslessCut</h3><p>قص ودمج سريع للملفات مع تجنب إعادة الترميز في حالات كثيرة.</p><div class="links"><a href="https://github.com/mifi/lossless-cut" target="_blank" rel="noopener">المصدر ↗</a></div></article>
+<main>
+<section id="browser">
+<h2>محررات الفيديو من المتصفح</h2><p class="sub">لا تحتاج تثبيت برنامج تحرير كامل. بعض هذه الأدوات تعمل محلياً داخل المتصفح؛ جرّب مقطعاً قصيراً أولاً.</p>
+<div class="grid">
+<article class="card"><span class="tag">مفتوح المصدر • MIT</span><h3>FreeCut</h3><p>محرر متعدد المسارات يعمل داخل المتصفح، مع معاينة وتحرير وتصدير محلي. يعتمد على تقنيات متصفح حديثة؛ قد تكون بعض الميزات غير متاحة في كل هاتف.</p><div class="links"><a href="https://freecut.net/" target="_blank" rel="noopener">فتح المحرر ↗</a><a href="https://github.com/walterlow/freecut" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">مفتوح المصدر • MIT</span><h3>OpenCut</h3><p>محرر ويب مفتوح المصدر لقص المقاطع وتحريرها وتصديرها محلياً، دون علامة مائية بحسب وصف المشروع. تطبيق الهاتف الأصلي ما زال ضمن خارطة الطريق.</p><div class="links"><a href="https://opencut.fun/" target="_blank" rel="noopener">تجربة المحرر ↗</a><a href="https://github.com/opencutvideo/Opencut" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">مجاني حسب الموقع الرسمي</span><h3>wide.video</h3><p>محرر يعمل محلياً في المتصفح، ويدعم طبقات متعددة وصيغ فيديو مختلفة وأدوات مثل الترجمة التلقائية. الموقع يذكر أنه بلا تسجيل أو رسوم أو علامة مائية.</p><div class="links"><a href="https://wide.video/" target="_blank" rel="noopener">فتح المحرر ↗</a><a href="https://wide.video/app/1.8.2/docs/" target="_blank" rel="noopener">الدليل ↗</a></div></article>
+</div>
 </section>
-<h2>الذكاء الاصطناعي وتوليد الفيديو</h2>
-<section class="grid">
-<article class="card"><span class="tag">واجهة سير عمل مرئية</span><h3>ComfyUI</h3><p>إنشاء سير عمل لتوليد الصور والفيديو باستخدام نماذج محلية وإضافات.</p><div class="links"><a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener">المصدر ↗</a></div></article>
-<article class="card"><span class="tag">نموذج توليد فيديو</span><h3>Wan 2.2</h3><p>نماذج لتوليد الفيديو من النص أو الصور؛ راجع متطلبات كل إصدار وترخيص الأوزان.</p><div class="links"><a href="https://github.com/Wan-Video/Wan2.2" target="_blank" rel="noopener">المصدر ↗</a></div></article>
+<section id="desktop">
+<h2>برامج مجانية للحاسوب</h2><p class="sub">أفضل عادةً للمشاريع الطويلة والأجهزة ذات الذاكرة الأكبر.</p>
+<div class="grid">
+<article class="card"><span class="tag">مبتدئ • مفتوح المصدر</span><h3>OpenShot</h3><p>قص وترتيب المقاطع وإضافة العناوين والمؤثرات على Windows وmacOS وLinux.</p><div class="links"><a href="https://www.openshot.org/" target="_blank" rel="noopener">الموقع ↗</a><a href="https://github.com/OpenShot/openshot-qt" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">متوسط • مفتوح المصدر</span><h3>Shotcut</h3><p>تحرير متعدد المسارات ومرشحات صوت وصورة وخيارات تصدير متنوعة.</p><div class="links"><a href="https://shotcut.org/" target="_blank" rel="noopener">الموقع ↗</a><a href="https://github.com/mltframework/shotcut" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">متقدم • مفتوح المصدر</span><h3>Kdenlive</h3><p>محرر متقدم بمسارات متعددة وأدوات مناسبة للمشاريع الأكبر.</p><div class="links"><a href="https://kdenlive.org/" target="_blank" rel="noopener">الموقع ↗</a><a href="https://github.com/KDE/kdenlive" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">قص سريع • مفتوح المصدر</span><h3>LosslessCut</h3><p>لقص ودمج ملفات الفيديو والصوت بسرعة، مع تجنب إعادة الترميز في كثير من الحالات.</p><div class="links"><a href="https://github.com/mifi/lossless-cut" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+</div>
 </section>
-<footer class="foot">هذا الدليل لا يستضيف النماذج ولا يقدم خدمة توليد سحابية. تحقق من الترخيص ومتطلبات الجهاز قبل الاستخدام التجاري. <a href="https://github.com/lm5293689-glitch/free-ai-video-tools" style="color:var(--accent)">مستودع المشروع على GitHub</a>.</footer>
-</main></body></html>
+<section id="ai">
+<h2>الذكاء الاصطناعي وتوليد الفيديو</h2><p class="sub">هذه الأدوات مجانية/مفتوحة المصدر، لكن تشغيل النماذج قد يتطلب GPU قوية ومساحة تخزين كبيرة.</p>
+<div class="grid">
+<article class="card"><span class="tag">سير عمل مرئي</span><h3>ComfyUI</h3><p>واجهة لبناء تدفقات توليد الصور والفيديو وربط النماذج والإضافات محلياً.</p><div class="links"><a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">نموذج توليد فيديو</span><h3>Wan 2.2</h3><p>نماذج لتوليد الفيديو من النص أو الصور. راجع متطلبات كل نموذج وترخيص أوزانه قبل التنزيل والاستخدام التجاري.</p><div class="links"><a href="https://github.com/Wan-Video/Wan2.2" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+<article class="card"><span class="tag">معالجة داخل المتصفح</span><h3>FFmpeg.wasm</h3><p>مكتبة مفتوحة المصدر لبناء أدوات قص وتحويل ومعالجة فيديو وصوت داخل المتصفح. هذه مكتبة للمطورين وليست محرراً جاهزاً للمستخدم.</p><div class="links"><a href="https://ffmpegwasm.netlify.app/" target="_blank" rel="noopener">التوثيق ↗</a><a href="https://github.com/ffmpegwasm/ffmpeg.wasm" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+</div>
+</section>
+<section id="phone">
+<h2>ماذا عن Android؟</h2>
+<div class="phone"><h3>جرّب من متصفح حديث، لكن لا تتوقع أن تعمل كل الميزات.</h3><p>محررات المتصفح المذكورة ليست كلها مصممة للهاتف. قد تتطلب شاشة كبيرة أو WebGPU أو ذاكرة عالية. على الهاتف ابدأ بمقطع قصير ودقة منخفضة، وإذا لم يعمل المحرر فجرّبه على حاسوب. لا توجد حالياً نسخة Android أصلية مؤكدة لكل هذه المشاريع.</p></div>
+</section>
+<div class="tip"><strong>اقتراح عملي:</strong> للمونتاج من المتصفح جرّب OpenCut أو FreeCut أولاً. للحاسوب جرّب Shotcut أو Kdenlive. لتوليد الفيديو بالذكاء الاصطناعي محلياً ابدأ بدراسة ComfyUI وWan 2.2، ولا تتوقع تشغيلهما على هاتف Android عادي.</div>
+</main>
+<footer>هذا الدليل مستقل ومجاني. الروابط تقود إلى مواقع ومشاريع مطوريها؛ راجع التراخيص والخصوصية والتوافق قبل الاستخدام. <br><a href="https://github.com/lm5293689-glitch/free-ai-video-tools">مستودع الدليل على GitHub ↗</a></footer>
+</body></html>
