@@ -82,8 +82,8 @@ parts=[]
 for i in range(1,7):
     part=f"{OUT}/part{i}.mp4"; parts.append(part)
     cmd=["ffmpeg","-y","-loop","1","-i",f"{OUT}/scene{i}.png","-t","10",
-         "-vf",f"zoompan=z='min(zoom+0.00035,1.035)':d=300:s={W}x{H}:fps=30,format=yuv420p",
-         "-r","30","-c:v","libx264","-preset","ultrafast","-crf","24",part]
+         "-vf",f"scale=1080:1920:flags=lanczos,zoompan=z='min(zoom+0.00035,1.035)':d=300:s=1080x1920:fps=30,format=yuv420p",
+         "-r","30","-c:v","libx264","-preset","slow","-crf","19","-tune","animation",part]
     subprocess.run(cmd,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 with open(f"{OUT}/concat.txt","w") as f:
     for p in parts: f.write(f"file '{os.path.abspath(p)}'\n")
@@ -116,5 +116,5 @@ if len(inputs)>4:
     audio_map=["-filter_complex",filtergraph,"-map","0:v","-map","[a]"]
 else:
     audio_map=["-filter_complex","[1:a]volume=0.24[a]","-map","0:v","-map","[a]"]
-subprocess.run(["ffmpeg","-y",*inputs,*audio_map,"-t","60","-c:v","copy","-c:a","aac","-b:a","160k","-movflags","+faststart",f"{OUT}/ma3alimi-sudani-ad-60s.mp4"],check=True)
+subprocess.run(["ffmpeg","-y",*inputs,*audio_map,"-t","60","-c:v","libx264","-preset","slow","-crf","19","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",f"{OUT}/ma3alimi-sudani-ad-60s.mp4"],check=True)
 print("Created build/ma3alimi-sudani-ad-60s.mp4")
